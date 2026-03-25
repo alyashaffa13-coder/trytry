@@ -1,0 +1,32 @@
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+.main-bg {
+  background-image: url('https://images.unsplash.com/photo-1495446815901-a7297e633e8d');
+}
+
+.hero-section {
+  background-image: url('https://images.unsplash.com/photo-1512820790803-83ca734da794');
+  background-size: cover;
+  background-position: center;
+}
+
+.book-card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.btn-buy {
+  margin-top: 10px;
+  background: #22c55e;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
